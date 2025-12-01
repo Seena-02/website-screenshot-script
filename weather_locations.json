@@ -1,0 +1,69 @@
+{
+  "locations": [
+    {
+      "name": "Rocklin-Sierra College Forecast",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.7883&LNG=-121.2065&DAYS=3&INT=6",
+      "filename": "rocklinsierra_college_weather_forecast"
+    },
+    {
+      "name": "El Dorado Hills Weather",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.6514&LNG=-121.0635&DAYS=3&INT=6",
+      "filename": "el_dorado_hills_weather_forecast"
+    },
+    {
+      "name": "Roseville - Sierra Vista Weather",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.7642&LNG=-121.3836&DAYS=7&INT=1",
+      "filename": "roseville_sierra_vista_weather_forecast"
+    },
+    {
+      "name": "Olivehurst - Weather",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=39.0778&LNG=-121.5353&DAYS=7&INT=1",
+      "filename": "olivehurst_weather_forecast"
+    },
+    {
+      "name": "Grantline Rd",
+      "url": "https://www.weather.gov/wrh/wxtable?lat=38.5466&lng=-121.1922&days=7&int=1&pop=g49.00",
+      "filename": "grantline_rd_weather_forecast"
+    },
+    {
+      "name": "Woodland Forecast",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.6705&LNG=-121.7422&DAYS=7&INT=1",
+      "filename": "woodland_weather_forecast"
+    },
+    {
+      "name": "Laguna Hills weather",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=33.6249&LNG=-117.8448&DAYS=7&INT=1",
+      "filename": "laguna_hills_weather_forecast"
+    },
+    {
+      "name": "GAP Murphy",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.4948&LNG=-121.3720&DAYS=7&INT=1",
+      "filename": "gap_murphy_weather_forecast"
+    },
+    {
+      "name": "Galt",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.2911&LNG=-121.2896&DAYS=7&INT=1",
+      "filename": "galt_weather_forecast"
+    },
+    {
+      "name": "Elk Grove AR TUSC",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.3835&LNG=-121.4061&DAYS=7&INT=1",
+      "filename": "elk_grove_ar_tusc_weather_forecast"
+    },
+    {
+      "name": "Antelope",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.7126&LNG=-121.3314&DAYS=7&INT=1",
+      "filename": "antelope_weather_forecast"
+    },
+    {
+      "name": "LINCOLN AUBURN RAVINE",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.8955&LNG=-121.2839&DAYS=7&INT=1",
+      "filename": "lincoln_auburn_ravine_weather_forecast"
+    },
+    {
+      "name": "Elk Grove Arbor",
+      "url": "https://www.weather.gov/wrh/WxTable?LAT=38.3866&LNG=-121.3977&DAYS=7&INT=1",
+      "filename": "elk_grove_arbor_weather_forecast"
+    }
+  ]
+}
